@@ -1,0 +1,11 @@
+{
+  "name": "claude-reel-editor",
+  "owner": { "name": "Sharath" },
+  "plugins": [
+    {
+      "name": "reel-editor",
+      "source": "./",
+      "description": "Edit talking-head reels with Claude: pause-cuts, captions, 3D effects, graphics, SFX. Free and local."
+    }
+  ]
+}

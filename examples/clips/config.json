@@ -1,0 +1,77 @@
+{
+  "fx": "fan",
+  "out": "clips_reel.mp4",
+  "kw": "CLIPS",
+  "hook": [
+    "ONE PODCAST",
+    "TEN REELS"
+  ],
+  "raw": "ONE LONG EPISODE",
+  "same": "10 CLIPS. 1 EPISODE.",
+  "anch": [
+    [
+      null,
+      0
+    ],
+    [
+      "Drop",
+      1
+    ],
+    [
+      "Cut",
+      1
+    ],
+    [
+      "Send",
+      1
+    ]
+  ],
+  "share": [
+    "SEND THIS TO EVERY",
+    "PODCASTER YOU KNOW"
+  ],
+  "prompt": [
+    "Here is my podcast transcript.",
+    "Find the 10 strongest standalone",
+    "30-second moments. For each give",
+    "start, end, and a 6-word hook.",
+    ""
+  ],
+  "reply": [
+    "clips.md",
+    "items"
+  ],
+  "items": [
+    [
+      "FIND",
+      "10 standalone moments"
+    ],
+    [
+      "LENGTH",
+      "30 s each"
+    ],
+    [
+      "GIVE",
+      "start, end, 6-word hook"
+    ]
+  ],
+  "cards": [
+    [
+      "10 clips",
+      "30 s each"
+    ],
+    [
+      "start + end times",
+      "plus a 6-word hook"
+    ],
+    [
+      "$0 / month",
+      "no editor needed"
+    ]
+  ],
+  "preset": "r5",
+  "style": "film",
+  "face_shift": 0,
+  "video": "raw.mp4",
+  "script": "script.txt"
+}

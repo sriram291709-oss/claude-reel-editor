@@ -1,0 +1,20 @@
+{
+  "preset": "",
+  "fx": "words",
+  "style": "pop",
+  "video": "raw.mp4",
+  "script": "script.txt",
+  "out": "my_reel.mp4",
+  "kw": "KEYWORD",
+  "hook": ["LINE ONE", "LINE TWO"],
+  "raw": "BEFORE CAPTION",
+  "same": "SAME CLIP. BETTER EDIT.",
+  "anch": [["Raw", 1], ["Paste", 1], ["Apply", 1], ["Send", 1]],
+  "share": ["SEND THIS TO THE FRIEND", "WHO NEEDS THIS"],
+  "prompt": ["Line 1 of the prompt", "Line 2", "Line 3", "Line 4", ""],
+  "reply": ["result.md", "items"],
+  "items": [["STEP", "what it gives"], ["STEP", "what it gives"], ["STEP", "what it gives"]],
+  "cards": [["result one", "detail"], ["$0 / month", "no editor needed"], ["result three", "detail"]],
+  "face_shift": 380,
+  "pronunciations": {}
+}

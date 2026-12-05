@@ -1,0 +1,66 @@
+{
+  "fx": "stamp",
+  "out": "editor_reel.mp4",
+  "kw": "EDITOR",
+  "hook": [
+    "YOUR EDITOR",
+    "CHARGES FOR THIS?"
+  ],
+  "raw": "RAW CLIP. NO EDIT.",
+  "same": "SAME REEL. NO INVOICE.",
+  "anch": [
+    [
+      "Raw",
+      1
+    ],
+    [
+      "Paste",
+      1
+    ],
+    [
+      "Export",
+      1
+    ],
+    [
+      "Send",
+      1
+    ]
+  ],
+  "share": [
+    "SEND THIS TO THE CREATOR",
+    "PAYING AN EDITOR"
+  ],
+  "prompt": [
+    "Here is my transcript with timestamps.",
+    "Give me: cut points for pauses",
+    "and fillers, a 2-word caption file,",
+    "and zoom times on key words.",
+    ""
+  ],
+  "reply": [
+    "edit_plan.md",
+    "items"
+  ],
+  "items": null,
+  "cards": [
+    [
+      "edit_plan.md \u00b7 {n} cuts",
+      "{L} caption lines \u00b7 zoom on key word"
+    ],
+    [
+      "$0 / month",
+      "no editor, no invoice"
+    ],
+    [
+      "one prompt",
+      "cuts + captions + zooms"
+    ]
+  ],
+  "preset": "r8",
+  "style": "badge",
+  "face_shift": 450,
+  "video": "raw.mp4",
+  "script": "script.txt",
+  "stamp_word": "invoice",
+  "zoom_words": true
+}

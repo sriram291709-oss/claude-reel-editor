@@ -1,0 +1,78 @@
+{
+  "fx": "pull",
+  "out": "cover_reel.mp4",
+  "kw": "COVER",
+  "hook": [
+    "COVERS IN",
+    "8 SECONDS"
+  ],
+  "raw": "THE PLAIN FRAME",
+  "same": "DONE. NO DESIGNER.",
+  "dshift": 1.2,
+  "anch": [
+    [
+      "Here's",
+      1
+    ],
+    [
+      "Paste",
+      1
+    ],
+    [
+      "Drop",
+      1
+    ],
+    [
+      "Your",
+      1
+    ]
+  ],
+  "share": [
+    "YOUR DESIGNER FRIEND",
+    "WILL HATE THIS"
+  ],
+  "prompt": [
+    "Here is my reel's hook.",
+    "Write a 3-line cover headline,",
+    "under 4 words a line, with",
+    "one orange accent word.",
+    ""
+  ],
+  "reply": [
+    "cover.md",
+    "items"
+  ],
+  "items": [
+    [
+      "LINE 1",
+      "under 4 words"
+    ],
+    [
+      "LINE 2",
+      "under 4 words"
+    ],
+    [
+      "ACCENT",
+      "one orange word"
+    ]
+  ],
+  "cards": [
+    [
+      "3-line headline",
+      "under 4 words a line"
+    ],
+    [
+      "1 orange accent word",
+      "pulls the eye"
+    ],
+    [
+      "copy, paste, done",
+      "no designer, no app"
+    ]
+  ],
+  "preset": "r9",
+  "style": "tool",
+  "face_shift": 380,
+  "video": "raw.mp4",
+  "script": "script.txt"
+}

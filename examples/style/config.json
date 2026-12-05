@@ -1,0 +1,77 @@
+{
+  "fx": "lock",
+  "out": "style_reel.mp4",
+  "kw": "STYLE",
+  "hook": [
+    "STEAL ANY",
+    "VIRAL EDIT"
+  ],
+  "raw": "MY RAW CLIP",
+  "same": "SAME STYLE. YOUR VIDEO.",
+  "anch": [
+    [
+      "Here's",
+      1
+    ],
+    [
+      "Describe",
+      1
+    ],
+    [
+      "Apply",
+      1
+    ],
+    [
+      "Send",
+      1
+    ]
+  ],
+  "share": [
+    "SEND THIS TO THE FRIEND",
+    "WHO SAVES REELS TO COPY"
+  ],
+  "prompt": [
+    "Here is how a reel I like is",
+    "edited: cut every 2 s, 2-word",
+    "captions, 10% zooms on key words.",
+    "Write a recipe I can apply",
+    "to my own clip."
+  ],
+  "reply": [
+    "recipe.md",
+    "items"
+  ],
+  "items": [
+    [
+      "CUTS",
+      "every 2 s"
+    ],
+    [
+      "CAPTIONS",
+      "2 words, uppercase"
+    ],
+    [
+      "ZOOMS",
+      "10% on key words"
+    ]
+  ],
+  "cards": [
+    [
+      "cut every 2 s",
+      "from the reference"
+    ],
+    [
+      "2-word captions",
+      "uppercase"
+    ],
+    [
+      "10% zooms",
+      "on key words"
+    ]
+  ],
+  "preset": "r7",
+  "style": "blue",
+  "face_shift": 450,
+  "video": "raw.mp4",
+  "script": "script.txt"
+}

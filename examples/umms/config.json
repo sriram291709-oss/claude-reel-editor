@@ -1,0 +1,63 @@
+{
+  "fx": "words",
+  "out": "umms_reel.mp4",
+  "kw": "UMM",
+  "hook": [
+    "STOP CUTTING",
+    "UMMS BY HAND"
+  ],
+  "raw": "UMM. UH. DEAD AIR.",
+  "same": "SAME TAKE. NO UMMS.",
+  "anch": [
+    [
+      "Raw",
+      1
+    ],
+    [
+      "Paste",
+      1
+    ],
+    [
+      "Apply",
+      1
+    ],
+    [
+      "Send",
+      1
+    ]
+  ],
+  "share": [
+    "SEND THIS TO THE FRIEND",
+    "WHO EDITS TILL 2 A.M."
+  ],
+  "prompt": [
+    "Here is my transcript with timestamps.",
+    "List every umm, uh and pause",
+    "over 0.5 s as a cut point",
+    "(start, end). Keep all other words.",
+    "Return a table."
+  ],
+  "reply": [
+    "cut_points.csv",
+    "cuts"
+  ],
+  "cards": [
+    [
+      "cut_points.csv \u00b7 {n} cuts",
+      "dead air removed: {r:.1f} s"
+    ],
+    [
+      "$0 / month",
+      "no editor, no app"
+    ],
+    [
+      "every umm listed",
+      "start and end time"
+    ]
+  ],
+  "preset": "r2",
+  "style": "glitch",
+  "face_shift": 450,
+  "video": "raw.mp4",
+  "script": "script.txt"
+}

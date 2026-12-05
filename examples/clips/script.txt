@@ -1,0 +1,1 @@
+One podcast. Ten reels. Zero editing. Drop the transcript into Claude. Ask for the ten strongest standalone moments, thirty seconds each, with start and end times. Cut at those marks. Ten clips from one episode. Send this to every podcaster you know. Comment CLIPS and I'll DM you the prompt.

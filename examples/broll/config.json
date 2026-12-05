@@ -1,0 +1,77 @@
+{
+  "fx": "rabbit",
+  "out": "broll_reel.mp4",
+  "kw": "BROLL",
+  "hook": [
+    "A VISUAL FOR",
+    "EVERY WORD"
+  ],
+  "raw": "JUST A TALKING HEAD",
+  "same": "SAME CLIP. MATCHED SHOTS.",
+  "anch": [
+    [
+      "Here's",
+      1
+    ],
+    [
+      "Paste",
+      1
+    ],
+    [
+      "Generate",
+      1
+    ],
+    [
+      "Send",
+      1
+    ]
+  ],
+  "share": [
+    "SEND THIS TO YOUR",
+    "FACELESS-PAGE FRIEND"
+  ],
+  "prompt": [
+    "Here is my script. For each",
+    "sentence write one shot: what to",
+    "show, duration in seconds, and",
+    "a style line I can reuse so",
+    "every shot matches."
+  ],
+  "reply": [
+    "shot_list.md",
+    "items"
+  ],
+  "items": [
+    [
+      "SHOT",
+      "what to show"
+    ],
+    [
+      "TIME",
+      "seconds per shot"
+    ],
+    [
+      "STYLE",
+      "one line, reused every shot"
+    ]
+  ],
+  "cards": [
+    [
+      "1 shot per sentence",
+      "what to show, how long"
+    ],
+    [
+      "one style line",
+      "reused so shots match"
+    ],
+    [
+      "no drift",
+      "same look every shot"
+    ]
+  ],
+  "preset": "r6",
+  "style": "scrap",
+  "face_shift": 150,
+  "video": "raw.mp4",
+  "script": "script.txt"
+}

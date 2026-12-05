@@ -1,0 +1,77 @@
+{
+  "fx": "vertigo",
+  "out": "zoom_reel.mp4",
+  "kw": "ZOOM",
+  "hook": [
+    "YOUR TALKING",
+    "HEAD IS BORING"
+  ],
+  "raw": "FLAT. NO ENERGY.",
+  "same": "SAME VOICE. MORE ENERGY.",
+  "anch": [
+    [
+      "Same",
+      1
+    ],
+    [
+      "Ask",
+      1
+    ],
+    [
+      "Punch",
+      1
+    ],
+    [
+      "Tag",
+      1
+    ]
+  ],
+  "share": [
+    "TAG SOMEONE WHOSE",
+    "VIDEOS NEED THIS"
+  ],
+  "prompt": [
+    "Here is my transcript with timestamps.",
+    "Pick the single strongest word",
+    "in each sentence. Return its",
+    "start time. I will punch in 10%",
+    "for 0.4 s on each."
+  ],
+  "reply": [
+    "zoom_plan.md",
+    "items"
+  ],
+  "items": [
+    [
+      "PICK",
+      "strongest word per sentence"
+    ],
+    [
+      "TIME",
+      "start time of each word"
+    ],
+    [
+      "ZOOM",
+      "10% for 0.4 s on each"
+    ]
+  ],
+  "cards": [
+    [
+      "1 word per sentence",
+      "the strongest one"
+    ],
+    [
+      "10% punch-in",
+      "0.4 s on each word"
+    ],
+    [
+      "$0 / month",
+      "no editor needed"
+    ]
+  ],
+  "preset": "r4",
+  "style": "hud",
+  "face_shift": 0,
+  "video": "raw.mp4",
+  "script": "script.txt"
+}

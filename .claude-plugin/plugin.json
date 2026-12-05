@@ -1,0 +1,8 @@
+{
+  "name": "reel-editor",
+  "version": "0.1.0",
+  "description": "Turn a raw talking-head clip into a finished 9:16 reel from inside Claude: auto pause-cuts, word-synced captions, 3D scene effects, graphics styles and synthesized SFX. $0, runs locally.",
+  "author": { "name": "Sharath", "url": "https://instagram.com/sharath_edits_ai" },
+  "license": "MIT",
+  "keywords": ["video", "reels", "shorts", "editing", "captions", "ffmpeg"]
+}

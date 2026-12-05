@@ -1,0 +1,63 @@
+{
+  "fx": "tear",
+  "out": "captions_reel.mp4",
+  "kw": "CAPTIONS",
+  "hook": [
+    "STOP PAYING",
+    "FOR CAPTIONS"
+  ],
+  "raw": "NOBODY STAYS",
+  "same": "SAME CLIP. SAME VOICE.",
+  "anch": [
+    [
+      "Raw",
+      1
+    ],
+    [
+      "Paste",
+      1
+    ],
+    [
+      "Same",
+      1
+    ],
+    [
+      "Send",
+      1
+    ]
+  ],
+  "share": [
+    "SEND THIS TO WHOEVER'S",
+    "STILL PAYING FOR CAPTIONS"
+  ],
+  "prompt": [
+    "Here are my words with timestamps.",
+    "Write an .ass caption file:",
+    "2 words per line, active word",
+    "orange (#F58A1F), uppercase,",
+    "exact words only."
+  ],
+  "reply": [
+    "caption.ass",
+    "lines"
+  ],
+  "cards": [
+    [
+      "caption.ass \u00b7 {L} lines",
+      "made by Claude in seconds"
+    ],
+    [
+      "$0 / month",
+      "no caption subscription"
+    ],
+    [
+      "active word in orange",
+      "2 words per line, uppercase"
+    ]
+  ],
+  "preset": "r1",
+  "style": "pop",
+  "face_shift": 330,
+  "video": "raw.mp4",
+  "script": "script.txt"
+}
