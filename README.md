@@ -4,6 +4,10 @@ Edit talking-head reels from inside Claude. Give it a raw clip and the script yo
 
 Built for [@sharath_edits_ai](https://instagram.com/sharath_edits_ai).
 
+![Demo: a reel made with this repo](docs/demo.gif)
+
+*A reel made with this repo from one raw take: hook split, prompt scene, before/after compare, share card.*
+
 ## What it does
 
 - **Cuts dead air.** Pauses are removed, and the pace is nudged up to land near 16 seconds.
