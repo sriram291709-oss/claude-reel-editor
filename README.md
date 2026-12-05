@@ -20,7 +20,7 @@ Every reel follows the same shape: hook split (raw | edited), a "before" take, a
 In Claude Code:
 
 ```
-/plugin marketplace add YOUR-GITHUB-USERNAME/claude-reel-editor
+/plugin marketplace add sriram291709-oss/claude-reel-editor
 /plugin install reel-editor@claude-reel-editor
 ```
 
